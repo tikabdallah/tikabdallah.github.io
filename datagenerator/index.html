@@ -34,30 +34,58 @@
   <link rel="alternate" hreflang="en" href="https://dahoni.com/en/datagenerator/" />
   <link rel="alternate" hreflang="x-default" href="https://dahoni.com/datagenerator/" />
 
-  <!-- Structured data: SoftwareApplication and FAQPage for the Data Generator hub -->
+  <!-- Structured data: SoftwareApplication, VideoObject and FAQPage for the Data Generator hub -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": "https://dahoni.com/datagenerator/#app",
         "name": "Dahoni Data Generator",
+        "alternateName": ["Data Generator for Salesforce", "sfdatagen"],
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Salesforce",
         "description": "Dahoni Data Generator est une application Salesforce native et gratuite qui génère des données de test réalistes sur n'importe quel objet standard ou personnalisé, sans code ni CSV.",
         "url": "https://dahoni.com/datagenerator/",
         "image": "https://dahoni.com/images/datagenerator/social-preview-fr.jpeg",
         "inLanguage": ["fr", "en"],
+        "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
           "price": "0",
-          "priceCurrency": "EUR"
+          "priceCurrency": "EUR",
+          "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0"
         },
+        "installUrl": "https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0",
+        "sameAs": [
+          "https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0",
+          "https://www.youtube.com/watch?v=57_JYzvhLVw"
+        ],
+        "video": { "@id": "https://dahoni.com/datagenerator/#video" },
         "publisher": {
           "@type": "Organization",
+          "@id": "https://dahoni.com/#org",
           "name": "Dahoni",
-          "url": "https://dahoni.com/"
+          "url": "https://dahoni.com/",
+          "logo": "https://dahoni.com/images/logo.png",
+          "sameAs": [
+            "https://www.linkedin.com/in/aabdallahgrenon/",
+            "https://github.com/dahoni-apps"
+          ]
         }
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://dahoni.com/datagenerator/#video",
+        "name": "Démo de Dahoni Data Generator : données de test Salesforce réalistes en quelques secondes",
+        "description": "Démonstration de Dahoni Data Generator, application Salesforce native et gratuite disponible sur l'AppExchange, qui génère des données de test réalistes sur les objets standard et personnalisés.",
+        "inLanguage": "fr",
+        "thumbnailUrl": "https://i.ytimg.com/vi/57_JYzvhLVw/maxresdefault.jpg",
+        "uploadDate": "2026-12-09",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/57_JYzvhLVw",
+        "contentUrl": "https://www.youtube.com/watch?v=57_JYzvhLVw",
+        "publisher": { "@id": "https://dahoni.com/#org" }
       },
       {
         "@type": "FAQPage",

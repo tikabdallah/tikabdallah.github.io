@@ -1,6 +1,6 @@
 # Dahoni
 
-> Antika Abdallah-Grenon — Architecte et Consultante Salesforce freelance certifiée, basée à Paris, France. Plus de 15 ans d'expérience Salesforce, 15 certifications actives, Triple Star Ranger Trailhead.
+> Antika Abdallah-Grenon, Architecte et Consultante Salesforce freelance certifiée, basée à Paris, France. Plus de 15 ans d'expérience Salesforce, 15 certifications actives, Triple Star Ranger Trailhead.
 
 Dahoni propose des missions de conseil et d'architecture CRM Salesforce pour des entreprises des secteurs banque, assurance et services. Spécialiste Financial Services Cloud (FSC), Sales Cloud, Service Cloud, Experience Cloud et Marketing Cloud.
 
@@ -18,12 +18,23 @@ Dahoni propose des missions de conseil et d'architecture CRM Salesforce pour des
 ### Pages Data Generator
 
 - [Data Generator](https://dahoni.com/datagenerator/) : présentation de l'application, fonctionnalités, FAQ, vidéo de démo, captures d'écran et installation depuis l'AppExchange.
+- [Vidéo de démo (YouTube)](https://www.youtube.com/watch?v=57_JYzvhLVw)
+
+## Dahoni Data Generator (English)
+
+Dahoni Data Generator is a free, native Salesforce app, available on the AppExchange and approved by the Salesforce Security Review. It generates realistic test data (also called dummy, mock, fake or demo data) on any standard or custom object, including managed package objects. It creates linked parent/child records in a single run, offers field-level control, reusable templates, one-click deletion and automatic generation after a sandbox refresh, with FR/EN data. Everything stays inside the Salesforce org: no external callouts, no code, no CSV. It runs on Developer Edition orgs, scratch orgs and sandboxes, with a built-in guard against production orgs.
+
+- [AppExchange listing (free install)](https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0)
+- [Product page (EN)](https://dahoni.com/en/datagenerator/): features, comparison with Universal Data Generator, Mockaroo, Snowfakery and custom Apex scripts, FAQ
+- [Demo video (YouTube)](https://www.youtube.com/watch?v=57_JYzvhLVw)
 
 ## Pages
 
 - [Accueil](https://dahoni.com/)
 - [Services](https://dahoni.com/services.html)
 - [Data Generator](https://dahoni.com/datagenerator/)
+- [Data Generator (EN)](https://dahoni.com/en/datagenerator/)
+- [Home (EN)](https://dahoni.com/en/)
 - [Mentions légales](https://dahoni.com/mentions-legales.html)
 - [Politique de confidentialité](https://dahoni.com/politique-de-confidentialite.html)
 
