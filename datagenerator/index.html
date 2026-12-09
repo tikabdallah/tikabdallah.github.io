@@ -63,7 +63,7 @@
         "@type": "FAQPage",
         "mainEntity": [
           { "@type": "Question", "name": "Qu'est-ce que Dahoni Data Generator ?", "acceptedAnswer": { "@type": "Answer", "text": "Dahoni Data Generator est une application Salesforce native et gratuite qui génère des données de test réalistes sur n'importe quel objet standard ou personnalisé, sans code ni CSV." } },
-          { "@type": "Question", "name": "Data Generator est-il gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Data Generator est gratuit, disponible dès maintenant en version bêta en attendant sa publication sur l'AppExchange." } },
+          { "@type": "Question", "name": "Data Generator est-il gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Data Generator est gratuit et disponible dès maintenant sur l'AppExchange." } },
           { "@type": "Question", "name": "Sur quels objets Salesforce Data Generator fonctionne-t-il ?", "acceptedAnswer": { "@type": "Answer", "text": "Data Generator fonctionne sur tout objet standard ou personnalisé de votre org, y compris les objets de managed packages comme CPQ (par exemple SBQQ__Quote__c)." } },
           { "@type": "Question", "name": "Data Generator peut-il générer des objets liés entre eux ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Vous pouvez générer en une seule exécution des objets liés entre eux via des champs de référence, ainsi que des objets totalement indépendants dans le même run." } },
           { "@type": "Question", "name": "Les données générées sortent-elles de mon org Salesforce ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Data Generator ne fait aucun callout externe : toutes les données générées restent à l'intérieur de votre org Salesforce." } },
@@ -390,6 +390,24 @@
       margin: 0 auto;
     }
 
+    .dg-video {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      margin: 2.5rem 0 4rem;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(15, 27, 61, 0.18);
+      background: var(--navy-dark);
+    }
+
+    .dg-video iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
     .dg-screenshot-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -639,7 +657,7 @@
       <div class="dg-hero-content">
         <div class="dg-hero-badges">
           <span class="dg-hero-eyebrow">Application Salesforce native</span>
-          <span class="dg-hero-pill"><span class="dg-hero-pill-dot"></span>Bêta disponible dès maintenant</span>
+          <span class="dg-hero-pill"><span class="dg-hero-pill-dot"></span>Disponible sur l'AppExchange</span>
         </div>
         <h1>Data Generator</h1>
         <p class="dg-hero-tagline">Générez vos données de test et de démo <span>en quelques secondes</span></p>
@@ -662,17 +680,16 @@
   <section class="dg-beta" id="install">
     <div class="dg-beta-inner">
       <h2 class="dg-section-title">Essayez Data Generator dès aujourd'hui</h2>
-      <p class="dg-section-sub">Data Generator arrive bientôt sur l'AppExchange. Installez dès maintenant le package bêta et générez vos premières données en quelques minutes.<br />Les générations sont possibles sur Developer Org, scratch org et sandbox, avec un garde-fou intégré pour éviter toute génération accidentelle sur une org de production.</p>
+      <p class="dg-section-sub">Data Generator est disponible gratuitement sur l'AppExchange. Installez-le en quelques clics et générez vos premières données en quelques minutes.<br />Les générations sont possibles sur Developer Org, scratch org et sandbox, avec un garde-fou intégré pour éviter toute génération accidentelle sur une org de production.</p>
 
       <div class="dg-beta-steps">
         <div class="dg-beta-step">
           <span class="dg-beta-step-num">1</span>
           <div>
-            <h3>Installer le package</h3>
-            <p>Choisissez le lien d'installation correspondant à votre org.</p>
+            <h3>Installer depuis l'AppExchange</h3>
+            <p>Ouvrez la fiche AppExchange de Data Generator, cliquez sur <strong>Get It Now</strong> puis choisissez votre org (Developer Org, scratch org ou sandbox).</p>
             <div class="dg-beta-install-links">
-              <a href="installation.html?org=dev" class="btn">Installer sur une dev / scratch org</a>
-              <a href="installation.html?org=sandbox" class="dg-btn-outline-dark">Installer sur une sandbox</a>
+              <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0" target="_blank" rel="noopener" class="btn">Installer depuis l'AppExchange</a>
             </div>
           </div>
         </div>
@@ -767,6 +784,10 @@
     <div class="dg-screenshots-inner">
       <h2 class="dg-section-title" style="margin-bottom: 0.5rem;">Voir l'application en action</h2>
       <p class="dg-section-sub">Interface 100% native Salesforce Lightning.</p>
+
+      <div class="dg-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/57_JYzvhLVw" title="Démo de Data Generator" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
 
       <div class="dg-screenshot-row">
         <img src="../images/datagenerator/slide_01.png" alt="Démarrer depuis un template ou de zéro" class="dg-screenshot-img" />
@@ -905,7 +926,7 @@
         </details>
         <details class="dg-faq-item">
           <summary>Data Generator est-il gratuit ?</summary>
-          <p>Oui. Data Generator est gratuit, disponible dès maintenant en version bêta en attendant sa publication sur l'AppExchange.</p>
+          <p>Oui. Data Generator est gratuit et disponible dès maintenant sur l'AppExchange.</p>
         </details>
         <details class="dg-faq-item">
           <summary>Sur quels objets Salesforce Data Generator fonctionne-t-il ?</summary>
@@ -930,9 +951,9 @@
   <!-- ── CTA ──────────────────────────────────────────────────────────────── -->
   <section class="dg-cta">
     <h2>Prêt·e à gagner du temps sur vos tests ?</h2>
-    <p>Data Generator est gratuit et disponible dès maintenant en version bêta, en attendant sa publication sur l'AppExchange.</p>
+    <p>Data Generator est gratuit et disponible dès maintenant sur l'AppExchange.</p>
     <div class="dg-cta-actions">
-      <a href="#install" class="btn">Installer le package</a>
+      <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0" target="_blank" rel="noopener" class="btn">Installer depuis l'AppExchange</a>
       <a href="/#contact" class="btn-outline">Me contacter</a>
     </div>
   </section>

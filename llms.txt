@@ -13,12 +13,11 @@ Dahoni propose des missions de conseil et d'architecture CRM Salesforce pour des
 
 ## Applications
 
-- [Data Generator](https://dahoni.com/datagenerator/) : application Salesforce native gratuite pour générer des données de test réalistes sur n'importe quel objet standard ou personnalisé, sans code ni CSV. Bientôt disponible sur l'AppExchange.
+- [Data Generator](https://dahoni.com/datagenerator/) : application Salesforce native gratuite pour générer des données de test réalistes sur n'importe quel objet standard ou personnalisé, sans code ni CSV. Disponible gratuitement sur l'AppExchange : https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0
 
 ### Pages Data Generator
 
-- [Data Generator](https://dahoni.com/datagenerator/) : présentation de l'application, fonctionnalités, FAQ, captures d'écran et installation du package bêta.
-- [Installer Data Generator](https://dahoni.com/datagenerator/installation.html) : formulaire pour recevoir le lien d'installation du package Salesforce.
+- [Data Generator](https://dahoni.com/datagenerator/) : présentation de l'application, fonctionnalités, FAQ, vidéo de démo, captures d'écran et installation depuis l'AppExchange.
 
 ## Pages
 
