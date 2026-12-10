@@ -407,13 +407,13 @@
       text-align: center;
     }
 
-    /* ── Screenshots ── */
-    .dg-screenshots {
+    /* ── Demo ── */
+    .dg-demo {
       background: #ffffff;
       padding: 5rem 2rem;
     }
 
-    .dg-screenshots-inner {
+    .dg-demo-inner {
       max-width: 1000px;
       margin: 0 auto;
     }
@@ -421,7 +421,7 @@
     .dg-video {
       position: relative;
       aspect-ratio: 16 / 9;
-      margin: 2.5rem 0 4rem;
+      margin: 2.5rem 0 0;
       border-radius: 1rem;
       overflow: hidden;
       box-shadow: 0 20px 50px rgba(15, 27, 61, 0.18);
@@ -434,46 +434,6 @@
       width: 100%;
       height: 100%;
       border: 0;
-    }
-
-    .dg-screenshot-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-      align-items: center;
-      margin-bottom: 4rem;
-    }
-
-    .dg-screenshot-row:last-child {
-      margin-bottom: 0;
-    }
-
-    .dg-screenshot-row.reverse {
-      direction: rtl;
-    }
-
-    .dg-screenshot-row.reverse > * {
-      direction: ltr;
-    }
-
-    .dg-screenshot-img {
-      width: 100%;
-      border: 1px solid var(--color-border);
-      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-    }
-
-    .dg-screenshot-text h3 {
-      font-family: var(--font-heading);
-      font-size: 1.2rem;
-      font-weight: 600;
-      color: var(--navy-dark);
-      margin: 0 0 0.75rem;
-    }
-
-    .dg-screenshot-text p {
-      color: var(--color-muted);
-      font-size: 0.95rem;
-      margin: 0;
     }
 
     /* ── Beta ── */
@@ -632,12 +592,6 @@
         grid-template-columns: 1fr 1fr;
       }
 
-      .dg-screenshot-row,
-      .dg-screenshot-row.reverse {
-        grid-template-columns: 1fr;
-        direction: ltr;
-      }
-
       .dg-beta-step {
         flex-direction: column;
       }
@@ -694,8 +648,8 @@
         </p>
         <div class="dg-hero-actions">
           <a href="#install" class="btn-solid-light">Installer le package</a>
+          <a href="#demo" class="btn-outline">Voir l'application en action</a>
           <a href="#fonctionnalites" class="btn-outline">Découvrir les fonctionnalités</a>
-          <a href="#screenshots" class="btn-outline">Voir l'application en action</a>
         </div>
       </div>
       <div class="dg-hero-image">
@@ -704,39 +658,14 @@
     </div>
   </section>
 
-  <!-- ── Beta ─────────────────────────────────────────────────────────────── -->
-  <section class="dg-beta" id="install">
-    <div class="dg-beta-inner">
-      <h2 class="dg-section-title">Essayez Data Generator dès aujourd'hui</h2>
-      <p class="dg-section-sub">Data Generator est disponible gratuitement sur l'AppExchange. Installez-le en quelques clics et générez vos premières données en quelques minutes.<br />Les générations sont possibles sur Developer Org, scratch org et sandbox, avec un garde-fou intégré pour éviter toute génération accidentelle sur une org de production.</p>
+  <!-- ── Demo ─────────────────────────────────────────────────────────────── -->
+  <section class="dg-demo" id="demo">
+    <div class="dg-demo-inner">
+      <h2 class="dg-section-title" style="margin-bottom: 0.5rem;">Voir l'application en action</h2>
+      <p class="dg-section-sub">Interface 100% native Salesforce Lightning.</p>
 
-      <div class="dg-beta-steps">
-        <div class="dg-beta-step">
-          <span class="dg-beta-step-num">1</span>
-          <div>
-            <h3>Installer depuis l'AppExchange</h3>
-            <p>Ouvrez la fiche AppExchange de Data Generator, cliquez sur <strong>Get It Now</strong> puis choisissez votre org (Developer Org, scratch org ou sandbox).</p>
-            <div class="dg-beta-install-links">
-              <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0" target="_blank" rel="noopener" class="btn">Installer depuis l'AppExchange</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="dg-beta-step">
-          <span class="dg-beta-step-num">2</span>
-          <div>
-            <h3>Assigner le permission set</h3>
-            <p>Assignez-vous le permission set <strong>« Data Generator User »</strong>.</p>
-          </div>
-        </div>
-
-        <div class="dg-beta-step">
-          <span class="dg-beta-step-num">3</span>
-          <div>
-            <h3>Faites un essai</h3>
-            <p>Ouvrez l'application Data Generator (App Launcher → recherchez « Data Generator »), sélectionnez <strong>New Generation from a Template</strong>, choisissez le template <strong>Sample</strong>, cliquez sur <strong>Create</strong>, puis sur <strong>Save &amp; Run</strong>.</p>
-          </div>
-        </div>
+      <div class="dg-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/57_JYzvhLVw" title="Démo de Data Generator" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
     </div>
   </section>
@@ -807,48 +736,40 @@
     </div>
   </section>
 
-  <!-- ── Screenshots ──────────────────────────────────────────────────────── -->
-  <section class="dg-screenshots" id="screenshots">
-    <div class="dg-screenshots-inner">
-      <h2 class="dg-section-title" style="margin-bottom: 0.5rem;">Voir l'application en action</h2>
-      <p class="dg-section-sub">Interface 100% native Salesforce Lightning.</p>
+  <!-- ── Beta ─────────────────────────────────────────────────────────────── -->
+  <section class="dg-beta" id="install">
+    <div class="dg-beta-inner">
+      <h2 class="dg-section-title">Essayez Data Generator dès aujourd'hui</h2>
+      <p class="dg-section-sub">Data Generator est disponible gratuitement sur l'AppExchange. Installez-le en quelques clics et générez vos premières données en quelques minutes.<br />Les générations sont possibles sur Developer Org, scratch org et sandbox, avec un garde-fou intégré pour éviter toute génération accidentelle sur une org de production.</p>
 
-      <div class="dg-video">
-        <iframe src="https://www.youtube-nocookie.com/embed/57_JYzvhLVw" title="Démo de Data Generator" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
+      <div class="dg-beta-steps">
+        <div class="dg-beta-step">
+          <span class="dg-beta-step-num">1</span>
+          <div>
+            <h3>Installer depuis l'AppExchange</h3>
+            <p>Ouvrez la fiche AppExchange de Data Generator, cliquez sur <strong>Get It Now</strong> puis choisissez votre org (Developer Org, scratch org ou sandbox).</p>
+            <div class="dg-beta-install-links">
+              <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=bd21ca48-5b5e-45ad-ab2c-129cefdc23d0" target="_blank" rel="noopener" class="btn">Installer depuis l'AppExchange</a>
+            </div>
+          </div>
+        </div>
 
-      <div class="dg-screenshot-row">
-        <img src="../images/datagenerator/slide_01.png" alt="Démarrer depuis un template ou de zéro" class="dg-screenshot-img" />
-        <div class="dg-screenshot-text">
-          <h3>Template ou configuration libre</h3>
-          <p>Démarrez une nouvelle génération depuis un template pré-configuré ou construisez votre propre configuration à partir de zéro. Un template sample (Sales Cloud) est fourni dès l'installation.</p>
+        <div class="dg-beta-step">
+          <span class="dg-beta-step-num">2</span>
+          <div>
+            <h3>Assigner le permission set</h3>
+            <p>Assignez-vous le permission set <strong>« Data Generator User »</strong>.</p>
+          </div>
+        </div>
+
+        <div class="dg-beta-step">
+          <span class="dg-beta-step-num">3</span>
+          <div>
+            <h3>Faites un essai</h3>
+            <p>Ouvrez l'application Data Generator (App Launcher → recherchez « Data Generator »), sélectionnez <strong>New Generation from a Template</strong>, choisissez le template <strong>Sample</strong>, cliquez sur <strong>Create</strong>, puis sur <strong>Save &amp; Run</strong>.</p>
+          </div>
         </div>
       </div>
-
-      <div class="dg-screenshot-row reverse">
-        <img src="../images/datagenerator/slide_04.png" alt="Générer plusieurs objets liés en une seule génération" class="dg-screenshot-img" />
-        <div class="dg-screenshot-text">
-          <h3>Relations entre objets</h3>
-          <p>Ajoutez autant d'objets que nécessaire dans une seule configuration. Les champs de référence permettent de lier automatiquement les enregistrements créés, par exemple pour associer des Contacts aux Accounts créés lors de la même génération.</p>
-        </div>
-      </div>
-
-      <div class="dg-screenshot-row">
-        <img src="../images/datagenerator/slide_06.png" alt="Historique des générations" class="dg-screenshot-img" />
-        <div class="dg-screenshot-text">
-          <h3>Génération instantanée &amp; historique complet</h3>
-          <p>Les enregistrements sont créés en quelques secondes. Chaque génération est tracée dans l'onglet Historique avec le nombre de records, la date et les éventuelles erreurs.</p>
-        </div>
-      </div>
-
-      <div class="dg-screenshot-row reverse">
-        <img src="../images/datagenerator/slide_08.png" alt="Paramètres et automatisation sandbox" class="dg-screenshot-img" />
-        <div class="dg-screenshot-text">
-          <h3>Automatisation sur rafraîchissement de sandbox</h3>
-          <p>Configurez vos templates pour qu'ils s'exécutent automatiquement à chaque refresh de sandbox. Idéal pour que vos environnements de test soient toujours prêts à l'emploi dès leur création.</p>
-        </div>
-      </div>
-
     </div>
   </section>
 
