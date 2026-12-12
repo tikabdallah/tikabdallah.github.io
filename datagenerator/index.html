@@ -1,15 +1,11 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7RKC02J4GS"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7RKC02J4GS');
-  </script>
   <meta charset="UTF-8" />
+  <!-- Consentement cookies (tarteaucitron.js) : Google Analytics et YouTube ne se chargent qu'après accord -->
+  <link rel="stylesheet" href="/tarteaucitron/css/tarteaucitron.min.css" />
+  <link rel="stylesheet" href="/cookies.css" />
+  <script src="/cookies.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Data Generator : données de test Salesforce | Dahoni</title>
   <meta name="description" content="Dahoni Data Generator génère des données de test Salesforce réalistes sur tout objet standard ou personnalisé, sans code ni CSV. App native, gratuite." />
@@ -102,9 +98,9 @@
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts/fonts.css" />
 
   <link rel="stylesheet" href="../style.css" />
 
@@ -665,7 +661,7 @@
       <p class="dg-section-sub">Interface 100% native Salesforce Lightning.</p>
 
       <div class="dg-video">
-        <iframe src="https://www.youtube-nocookie.com/embed/57_JYzvhLVw" title="Démo de Data Generator" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="youtube_player" videoID="57_JYzvhLVw" title="Démo de Data Generator" rel="0" referrerpolicy="strict-origin-when-cross-origin"></div>
       </div>
     </div>
   </section>
@@ -904,6 +900,8 @@
       <a href="/mentions-legales.html">Mentions légales</a>
       ·
       <a href="/politique-de-confidentialite.html">Politique de confidentialité</a>
+      ·
+      <a href="#tarteaucitron" class="tarteaucitronOpenPanel">Gérer les cookies</a>
     </p>
     <p>© Copyright 2026 Dahoni. Tous droits réservés.</p>
   </footer>

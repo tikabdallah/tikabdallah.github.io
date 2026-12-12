@@ -805,6 +805,18 @@ textarea { resize: vertical; min-height: 130px; }
   line-height: 1.5;
 }
 
+.form-recaptcha {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: rgba(15, 27, 61, 0.55);
+}
+
+.form-recaptcha a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .form-grid .btn {
   width: 100%;
   justify-content: center;

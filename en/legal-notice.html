@@ -1,15 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7RKC02J4GS"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7RKC02J4GS');
-  </script>
   <meta charset="UTF-8" />
+  <!-- Consentement cookies (tarteaucitron.js) : Google Analytics et YouTube ne se chargent qu'après accord -->
+  <link rel="stylesheet" href="/tarteaucitron/css/tarteaucitron.min.css" />
+  <link rel="stylesheet" href="/cookies.css" />
+  <script src="/cookies.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Legal Notice – Dahoni</title>
   <meta name="description" content="Legal notice for the Dahoni website." />
@@ -29,9 +25,9 @@
   <link rel="alternate" hreflang="en" href="https://dahoni.com/en/legal-notice.html" />
   <link rel="alternate" hreflang="x-default" href="https://dahoni.com/mentions-legales.html" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts/fonts.css" />
 
   <link rel="stylesheet" href="../style.css" />
 </head>
@@ -110,6 +106,8 @@
       <a href="/en/legal-notice.html">Legal notice</a>
       –
       <a href="/en/privacy-policy.html">Privacy policy</a>
+      –
+      <a href="#tarteaucitron" class="tarteaucitronOpenPanel">Cookie settings</a>
     </p>
     <p>© Copyright 2026 Dahoni. All rights reserved.</p>
   </footer>

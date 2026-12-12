@@ -1,0 +1,196 @@
+/* ═══ Bandeau et panneau de consentement (tarteaucitron.js) ═══════════════
+   Surcharge le thème par défaut (/tarteaucitron/css/tarteaucitron.min.css)
+   pour un encart compact en bas à droite, aux couleurs du site.
+   ════════════════════════════════════════════════════════════════════════ */
+
+/* ── Encart ── */
+html body #tarteaucitronRoot #tarteaucitronAlertBig {
+  box-sizing: border-box;
+  left: auto;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  width: min(460px, calc(100% - 2rem));
+  margin: 0;
+  padding: 1.5rem 1.5rem 1rem;
+  background: #ffffff;
+  border: 1px solid rgba(15, 27, 61, 0.08);
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 50px rgba(15, 27, 61, 0.22);
+  text-align: left;
+  font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+}
+
+html body #tarteaucitronRoot #tarteaucitronAlertBig::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ── Texte ── */
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronDisclaimerAlert {
+  display: block;
+  padding: 0;
+  margin: 0 0 1rem;
+  max-height: 50vh;
+  color: #0f1b3d;
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronDisclaimerAlert a {
+  color: #3b6fa0;
+  font-size: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronDisclaimerAlert a:hover {
+  color: #1e3a5f;
+}
+
+/* ── Boutons : « Refuser » et « Accepter » strictement identiques ── */
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronPersonalize2,
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronAllDenied2,
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronCloseAlert {
+  float: right;
+  margin: 0 0 0 0.25rem;
+  padding: 0.6rem 0.8rem;
+  background: transparent;
+  border: 0;
+  border-radius: 0.4rem;
+  color: #3b6fa0;
+  font-family: inherit;
+  font-size: 0.85rem !important;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* « Personnaliser » : à gauche, plus discret */
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronCloseAlert {
+  float: left;
+  margin: 0;
+  padding-left: 0;
+  padding-right: 0;
+  color: rgba(15, 27, 61, 0.6);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronPersonalize2:hover,
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronAllDenied2:hover {
+  background: #e8edf3;
+  color: #1e3a5f;
+}
+
+html body #tarteaucitronRoot #tarteaucitronAlertBig #tarteaucitronCloseAlert:hover {
+  background: transparent;
+  color: #0f1b3d;
+}
+
+html body #tarteaucitronRoot #tarteaucitronAlertBig button:focus-visible {
+  outline: 2px solid #3b6fa0;
+  outline-offset: 2px;
+}
+
+/* Pas d'icônes ✓ / ✗ dans l'encart */
+html body #tarteaucitronRoot #tarteaucitronAlertBig .tarteaucitronCheck,
+html body #tarteaucitronRoot #tarteaucitronAlertBig .tarteaucitronCross {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  html body #tarteaucitronRoot #tarteaucitronAlertBig {
+    right: 1rem;
+    bottom: 1rem;
+    padding: 1.25rem 1.25rem 0.75rem;
+  }
+}
+
+/* ── Panneau « Personnaliser » : jaune par défaut remplacé par le bleu du site ── */
+/* Bouton non sélectionné : gris-bleu clair */
+html body #tarteaucitronRoot #tarteaucitron .tarteaucitronAllow,
+html body #tarteaucitronRoot #tarteaucitron .tarteaucitronDeny {
+  background-color: #e8edf3 !important;
+  color: #0f1b3d !important;
+  border-radius: 0.4rem;
+}
+
+/* Bouton « Enregistrer » */
+html body #tarteaucitronRoot #tarteaucitron #tarteaucitronSaveButton {
+  background-color: #0f1b3d !important;
+  color: #ffffff !important;
+}
+
+/* Bouton sélectionné : bleu marine */
+html body #tarteaucitronRoot #tarteaucitron #tarteaucitronServices #tarteaucitronAllAllowed.tarteaucitronIsSelected,
+#tarteaucitron #tarteaucitronServices #tarteaucitronAllDenied.tarteaucitronIsSelected,
+#tarteaucitron #tarteaucitronServices #tarteaucitronAllDenied2.tarteaucitronIsSelected,
+#tarteaucitron #tarteaucitronServices .tarteaucitronLine.tarteaucitronIsAllowed .tarteaucitronAllow,
+#tarteaucitron #tarteaucitronServices #tarteaucitronServices_mandatory .tarteaucitronLine button.tarteaucitronAllow,
+#tarteaucitron #tarteaucitronServices .tarteaucitronLine.tarteaucitronIsDenied .tarteaucitronDeny {
+  background-color: #1e3a5f !important;
+  color: #ffffff !important;
+}
+
+/* ── Vidéo YouTube en attente de consentement ── */
+.dg-video .youtube_player {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.dg-video .youtube_player iframe {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0;
+}
+
+.dg-video .tac_activate {
+  background:
+    linear-gradient(rgba(15, 27, 61, 0.72), rgba(15, 27, 61, 0.72)),
+    url('/images/datagenerator/video-poster.jpg') center / cover no-repeat;
+  font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-size: 1rem;
+}
+
+.dg-video .tac_activate .tac_float {
+  padding: 1.5rem;
+}
+
+.dg-video .tac_activate .tac_float > span {
+  display: block;
+  max-width: 34rem;
+  margin: 0 auto 1rem;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+.dg-video .tac_activate .tarteaucitronCheck {
+  display: none;
+}
+
+.dg-video .tac_activate .tac_float .tarteaucitronAllow {
+  margin: 0;
+  line-height: 1;
+  padding: 0.75rem 1.4rem;
+  background: #ffffff;
+  border-radius: 999px;
+  color: #0f1b3d;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.dg-video .tac_activate .tac_float .tarteaucitronAllow:hover {
+  background: #e8edf3;
+}

@@ -1,15 +1,11 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7RKC02J4GS"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7RKC02J4GS');
-  </script>
   <meta charset="UTF-8" />
+  <!-- Consentement cookies (tarteaucitron.js) : Google Analytics et YouTube ne se chargent qu'après accord -->
+  <link rel="stylesheet" href="/tarteaucitron/css/tarteaucitron.min.css" />
+  <link rel="stylesheet" href="/cookies.css" />
+  <script src="/cookies.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dahoni | Architecte et Experte Salesforce Freelance</title>
   <meta name="description" content="Architecte et consultante Salesforce freelance certifiée en France. Spécialiste Financial Services Cloud (banque, assurance), Sales Cloud, Service Cloud." />
@@ -30,9 +26,9 @@
   <link rel="alternate" hreflang="en" href="https://dahoni.com/en/" />
   <link rel="alternate" hreflang="x-default" href="https://dahoni.com/" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts/fonts.css" />
 
   <script>
     if (!localStorage.getItem('dahoni_lang')) {
@@ -43,7 +39,6 @@
   </script>
 
   <link rel="stylesheet" href="style.css" />
-  <script src="https://www.google.com/recaptcha/api.js?render=6LfjdTotAAAAANSlF-InRzsS3klxY07Ryd6Qucmk" async defer></script>
 
   <script type="application/ld+json">
   {
@@ -327,6 +322,7 @@
           </div>
           <div class="form-full">
             <button type="submit" class="btn">Envoyer</button>
+            <p class="form-recaptcha">Ce formulaire est protégé contre le spam par Google reCAPTCHA, chargé uniquement lorsque vous commencez à le remplir. Les <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">règles de confidentialité</a> et les <a href="https://policies.google.com/terms?hl=fr" target="_blank" rel="noopener">conditions d'utilisation</a> de Google s'appliquent.</p>
           </div>
 
         </div>
@@ -346,6 +342,8 @@
       <a href="/mentions-legales.html">Mentions légales</a>
       –
       <a href="/politique-de-confidentialite.html">Politique de confidentialité</a>
+      –
+      <a href="#tarteaucitron" class="tarteaucitronOpenPanel">Gérer les cookies</a>
     </p>
     <p>© Copyright 2026 Dahoni. Tous droits réservés.</p>
   </footer>
@@ -358,12 +356,31 @@
 
     const SITE_KEY = '6LfjdTotAAAAANSlF-InRzsS3klxY07Ryd6Qucmk';
 
+    // reCAPTCHA (Google) n'est chargé que lorsque le visiteur commence à remplir le formulaire.
+    let recaptchaPromise = null;
+    function loadRecaptcha() {
+      if (!recaptchaPromise) {
+        recaptchaPromise = new Promise((resolve, reject) => {
+          const s = document.createElement('script');
+          s.src = 'https://www.google.com/recaptcha/api.js?render=' + SITE_KEY;
+          s.async = true;
+          s.onload = () => grecaptcha.ready(resolve);
+          s.onerror = () => { recaptchaPromise = null; reject(new Error('reCAPTCHA')); };
+          document.head.appendChild(s);
+        });
+      }
+      return recaptchaPromise;
+    }
+    form.addEventListener('focusin', () => { loadRecaptcha().catch(() => {}); }, { once: true });
+    form.addEventListener('input', () => { loadRecaptcha().catch(() => {}); }, { once: true });
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       successMsg.style.display = 'none';
       errorMsg.style.display = 'none';
 
       try {
+        await loadRecaptcha();
         const token = await new Promise((resolve, reject) => {
           grecaptcha.ready(() => {
             grecaptcha.execute(SITE_KEY, { action: 'contact' }).then(resolve).catch(reject);
