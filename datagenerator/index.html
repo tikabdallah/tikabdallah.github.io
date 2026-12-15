@@ -30,6 +30,14 @@
   <link rel="alternate" hreflang="en" href="https://dahoni.com/en/datagenerator/" />
   <link rel="alternate" hreflang="x-default" href="https://dahoni.com/datagenerator/" />
 
+  <script>
+    if (!localStorage.getItem('dahoni_lang')) {
+      if (!(navigator.language || '').toLowerCase().startsWith('fr')) {
+        window.location.replace('/en/datagenerator/' + window.location.search + window.location.hash);
+      }
+    }
+  </script>
+
   <!-- Structured data: SoftwareApplication, VideoObject and FAQPage for the Data Generator hub -->
   <script type="application/ld+json">
   {
